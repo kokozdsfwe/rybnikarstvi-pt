@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rybníkářství PT a.s.</title>
+<style>
+body {
+margin: 0;
+font-family: Arial, Helvetica, sans-serif;
+background: #f4f6f8;
+color: #333;
+}
+
+header {
+background: linear-gradient(135deg, #1e88e5, #43a047);
+color: white;
+padding: 60px 20px;
+text-align: center;
+}
+
+header h1 {
+margin: 0;
+font-size: 2.5em;
+}
+
+header p {
+font-size: 1.2em;
+margin-top: 10px;
+}
+
+section {
+max-width: 1000px;
+margin: 40px auto;
+padding: 0 20px;
+}
+
+h2 {
+color: #1e88e5;
+margin-bottom: 10px;
+}
+
+.card {
+background: white;
+padding: 25px;
+border-radius: 10px;
+box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+margin-bottom: 30px;
+}
+
+ul {
+columns: 2;
+list-style: none;
+padding: 0;
+}
+
+ul li::before {
+content: "🐟 ";
+}
+
+.contact p {
+font-size: 1.1em;
+}
+
+footer {
+background: #222;
+color: #aaa;
+text-align: center;
+padding: 20px;
+font-size: 0.9em;
+}
+
+@media (max-width: 600px) {
+ul {
+columns: 1;
+}
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Rybníkářství PT a.s.</h1>
+<p>Chov, výtěr a prodej sladkovodních ryb</p>
+</header>
+
+<section>
+<div class="card">
+<h2>O naší firmě</h2>
+<p>
+Rybníkářství PT a.s. se zabývá chovem a prodejem sladkovodních ryb,
+výtěrem ryb a prodejem rybího plůdku. Specializujeme se na prodej
+kapřího plůdku, násady kapra a dalších druhů ryb.
+</p>
+<p>
+Naše ryby jsou chovány v přírodních podmínkách s důrazem na kvalitu,
+zdraví a tradiční rybníkářské postupy.
+</p>
+</div>
+
+<div class="card">
+<h2>Chované druhy ryb</h2>
+<ul>
+<li>Kapr obecný</li>
+<li>Amur bílý</li>
+<li>Lín obecný</li>
+<li>Štika obecná</li>
+<li>Candát obecný</li>
+<li>Okoun říční</li>
+<li>Úhoř obecný</li>
+<li>Síh peleď</li>
+<li>Sumec velký</li>
+<li>Bílá ryba</li>
+</ul>
+</div>
+
+<div class="card contact">
+<h2>Kontakt</h2>
+<p>📧 E-mail: <a href="mailto:kubaakubanarybach@gmail.com">kubaakubanarybach@gmail.com</a></p>
+<p>📞 Telefon: <a href="tel:+420603590964">603 590 964</a></p>
+</div>
+</section>
+
+<footer>
+© 2026 Rybníkářství PT a.s. | Všechna práva vyhrazena
+</footer>
+
+</body>
+</html>
